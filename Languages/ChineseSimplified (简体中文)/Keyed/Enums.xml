@@ -139,7 +139,7 @@
   <!-- EN: Committing changes -->
   <EItemUpdateStatus_k_EItemUpdateStatusCommittingChanges>提交变更</EItemUpdateStatus_k_EItemUpdateStatusCommittingChanges>
 
-  <!-- Mod sources -->
+  <!-- 模组来源 -->
   <!-- EN: Official content -->
   <ContentSource_OfficialModsFolder>官方内容</ContentSource_OfficialModsFolder>
   <!-- EN: Local folder -->

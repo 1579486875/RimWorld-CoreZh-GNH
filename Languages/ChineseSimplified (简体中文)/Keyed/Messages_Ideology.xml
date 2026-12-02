@@ -95,7 +95,7 @@
   <!-- EN: {0} has been successfully completed. -->
   <MessageCharityQuestEndedSuccess>{0}成功完成。</MessageCharityQuestEndedSuccess>
 
-  <!-- Ideo UI -->
+  <!-- 意识形态界面 -->
   <!-- EN: Cannot remove -->
   <CannotRemove>无法移除</CannotRemove>
   <!-- EN: Cannot remove {MEME} -->

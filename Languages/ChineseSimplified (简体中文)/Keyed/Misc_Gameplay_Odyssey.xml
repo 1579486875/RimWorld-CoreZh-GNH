@@ -117,7 +117,7 @@
   <!-- EN: View the gravship’s current range on the world map. -->
   <ViewRangeDesc>查看当前逆重飞船在世界地图上的范围。</ViewRangeDesc>
 
-  <!-- Map generation -->
+  <!-- 地图生成 -->
   <!-- EN: Landmark -->
   <Landmark>地标</Landmark>
   <!-- EN: {ANIMALKIND_label} habitat -->

@@ -149,7 +149,7 @@
   <!-- EN: Generate world -->
   <GenerateWorld>生成世界</GenerateWorld>
 
-  <!-- Mods config -->
+  <!-- 模组配置 -->
   <!-- EN: Open Steam Workshop -->
   <OpenSteamWorkshop>打开 Steam 创意工坊</OpenSteamWorkshop>
   <!-- EN: Get mods from forum -->
@@ -723,7 +723,7 @@
   <!-- EN: Ignore -->
   <Ignore>忽略</Ignore>
   
-  <!-- Progress bar -->
+  <!-- 进度条 -->
   <!-- EN: Generating world -->
   <GeneratingWorld>生成世界中</GeneratingWorld>
   <!-- EN: Generating planet -->

@@ -30,7 +30,7 @@
   <!-- EN: Resulting from gene -->
   <ComesFromGene>由基因引起</ComesFromGene>
 
-  <!-- Job reports -->
+  <!-- 工作报表 -->
   <!-- EN: removing {0}. -->
   <ReportRemovingMechlink>正在移除{0}。</ReportRemovingMechlink>
   <!-- EN: from {TEACHER_labelShort} -->
@@ -544,7 +544,7 @@
   <!-- EN: Polluted {0} -->
   <PollutedTerrain>受污染的{0}</PollutedTerrain>
 
-  <!-- Growth vat -->
+  <!-- 培育槽 -->
   <!-- EN: Biostarvation -->
   <Biostarvation>生理饥饿</Biostarvation>
   <!-- EN: One or more growth vats are experiencing biostarvation from lack of nutrition or power.\n\nIf biostarvation reaches 100%, the contained people will die. -->

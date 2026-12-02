@@ -9,7 +9,7 @@
   <!-- EN: This will upset {HOLDER_possessive} current heir {HEIR_nameFull}. -->
   <MakeHeirPreviousHeirWarning>这将使{HOLDER_possessive}个当前继承人{HEIR_nameFull}不高兴。</MakeHeirPreviousHeirWarning>
 
-  <!-- Call aid -->
+  <!-- 呼叫支援 -->
   <!-- EN: Call aid... -->
   <CommandCallRoyalAid>呼叫支援</CommandCallRoyalAid>
   <!-- EN: Call for aid using a special permit.\n\nEach type of aid may be used for free once, after which you must wait to use it for free again. You can use the aid more frequently, but it costs honor to do so. -->

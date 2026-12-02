@@ -59,7 +59,7 @@
   <!-- EN: Auto-cut -->
   <TabWindTurbineAutoCut>自动割除</TabWindTurbineAutoCut>
   
-  <!-- Bills tab  -->
+  <!-- 清单页 -->
   <!-- EN: Add bill -->
   <AddBill>添加清单</AddBill>
   <!-- EN: The recipe {0} requires the skills below. None of your colonists have these skills, so nobody will do this bill. -->
@@ -264,7 +264,7 @@
   <!-- EN: Extreme -->
   <ExtremePain>极度</ExtremePain>
 
-  <!-- Training tab -->
+  <!-- 训练页 -->
   <!-- EN: Trainability -->
   <Trainability>可训练度</Trainability>
   <!-- EN: Requires {0} trainability. -->
@@ -275,7 +275,7 @@
   <!-- EN: Prerequisite needed: {0} -->
   <TrainingNeedsPrerequisite>前置研究项目：{0}</TrainingNeedsPrerequisite>
   
-  <!-- Social tab -->
+  <!-- 社交页 -->
   <!-- EN: Kidnapped -->
   <Kidnapped>被绑架</Kidnapped>
   <!-- EN: Lent to {FACTION_name}, returns in {1} -->
@@ -295,7 +295,7 @@
   <!-- EN: I'm a psychopath -->
   <IAmPsychopath>我是心理变态</IAmPsychopath>
   
-  <!-- Gear tab -->
+  <!-- 装备页 -->
   <!-- EN: Overall armor -->
   <OverallArmor>总护甲</OverallArmor>
   <!-- EN: Mass carried: {0} / {1} kg -->
@@ -309,7 +309,7 @@
   <!-- EN: Heat -->
   <ArmorHeat>热能护甲</ArmorHeat>
   
-  <!-- Log tab -->
+  <!-- 日志页 -->
   <!-- EN: Show all -->
   <ShowAll>显示全部</ShowAll>
   <!-- EN: Show combat -->
@@ -361,7 +361,7 @@
   <!-- EN: Do you really want to remove {0}? -->
   <ConfirmRemoveItemDialog>你真的想去掉{0}吗？</ConfirmRemoveItemDialog>
   
-  <!-- Quests tab -->
+  <!-- 任务页 -->
   <!-- EN: Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't receive notifications about dismissed quests. -->
   <DismissQuest>取消此任务并将其移至「历史记录」标签。\n\n可以随时取消任务。其影响和有效期将照常进行。你不会收到有关已取消任务的通知。</DismissQuest>
   <!-- EN: Un-dismiss this quest.\n\nThe quest will be returned to the available or active tab, and notifications will be re-enabled. -->
@@ -437,7 +437,7 @@
   <!-- EN: Auto-cut blocking plants -->
   <WindTurbineAutoCut_EnabledCheckbox>自动割除阻挡的植物</WindTurbineAutoCut_EnabledCheckbox>
   
-  <!-- Study tab  -->
+  <!-- 研究页 -->
   <!-- EN: Study progress -->
   <StudyNotesTab_StudyProgress>调查进度</StudyNotesTab_StudyProgress>
   <!-- EN: Ongoing -->

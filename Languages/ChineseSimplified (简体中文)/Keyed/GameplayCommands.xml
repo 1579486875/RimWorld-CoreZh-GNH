@@ -267,7 +267,7 @@
   <!-- EN: Create stockpile -->
   <CommandMakeBeaconStockpileLabel>建立储存区</CommandMakeBeaconStockpileLabel>
 
-  <!-- Sun lamp -->
+  <!-- 太阳灯 -->
   <!-- EN: Create a growing zone around this building exactly matching the shape of the lamp's light radius. -->
   <CommandSunLampMakeGrowingZoneDesc>在太阳灯有效半径范围内创建一个种植区。</CommandSunLampMakeGrowingZoneDesc>
   <!-- EN: Create growing zone -->
@@ -425,7 +425,7 @@
   <!-- EN: Remove this person or animal from the caravan. -->
   <CommandRemoveFromCaravanDesc>将这个人或动物移出远行队。</CommandRemoveFromCaravanDesc>
   
-  <!-- Add to caravan -->
+  <!-- 加入商队 -->
   <!-- EN: Add to caravan -->
   <CommandAddToCaravan>加入远行队</CommandAddToCaravan>
   <!-- EN: Add this person or animal to the forming caravan. -->
@@ -445,7 +445,7 @@
   <!-- EN: The following items are loaded onto creatures who won't be a part of the caravan and will be left behind: -->
   <ConfirmForceDepartItemsOnPawnsNotLeaving>以下物品已装载于未编入远行队的驮兽之上，无法被带走：</ConfirmForceDepartItemsOnPawnsNotLeaving>
   
-  <!-- Show map -->
+  <!-- 显示地图 -->
   <!-- EN: Zoom in -->
   <CommandShowMap>放大</CommandShowMap>
   <!-- EN: Zoom in on this area. -->
@@ -477,7 +477,7 @@
   <!-- EN: Give {0}? -->
   <CommandFulfillTradeOfferConfirm>交付 {0}？</CommandFulfillTradeOfferConfirm>
   
-  <!-- Take off -->
+  <!-- 起飞 -->
   <!-- EN: Take off -->
   <CommandTakeOff>发射飞船</CommandTakeOff>
   <!-- EN: Get on board the ship and escape the planet. -->
@@ -741,7 +741,7 @@
   <!-- EN: No uses left. -->
   <CommandNoUsesLeft>无用处。</CommandNoUsesLeft>
 
-  <!-- Map Portal -->
+  <!-- 地图传送门 -->
   <!-- EN: View {0} -->
   <CommandViewPocketMapLabel>查看{0}</CommandViewPocketMapLabel>
   <!-- EN: View the connected {0} map. -->

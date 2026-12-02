@@ -21,7 +21,7 @@
   <!-- EN: {0_nameDef} is using death refusal to self-resurrect. -->
   <MessageUsingSelfResurrection>{0_nameDef}正在使用死亡回避来进行自我复活。</MessageUsingSelfResurrection>
 
-  <!-- Pit Gate -->
+  <!-- 深坑之门 -->
   <!-- EN: The pit gate has collapsed. -->
   <MessagePitGateCollapsed>巨坑坍塌了。</MessagePitGateCollapsed>
   <!-- EN: A pit burrow has collapsed. -->

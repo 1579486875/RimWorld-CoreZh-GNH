@@ -891,7 +891,7 @@
   <!-- EN: No fuel -->
   <NoFuel>无燃料</NoFuel>
 
-  <!-- Job reports -->
+  <!-- 工作报表 -->
   <!-- EN: hauling {THING_label} to {DESTINATION}. -->
   <ReportHaulingTo>正在搬运{THING_label}至{DESTINATION}。</ReportHaulingTo>
   <!-- EN: burying {THING_label} in {DESTINATION}. -->
@@ -1537,7 +1537,7 @@
   <!-- EN: uncomfortable temperature -->
   <NotEnjoyableOutsideTemperature>温度不适宜</NotEnjoyableOutsideTemperature>
 
-  <!-- Colonist bar -->
+  <!-- 殖民者栏 -->
   <!-- EN: Medical rest -->
   <ActivityIconMedicalRest>休养</ActivityIconMedicalRest>
   <!-- EN: Sleeping -->
@@ -1923,7 +1923,7 @@
   <!-- EN: {0} of {1} and {2} -->
   <ThingOfTwoSources>{1}与{2}的{0}</ThingOfTwoSources>
 
-  <!-- Gas types -->
+  <!-- 气体类型 -->
   <!-- EN: blind smoke -->
   <BlindSmoke>致盲烟雾</BlindSmoke>
   <!-- EN: tox gas -->

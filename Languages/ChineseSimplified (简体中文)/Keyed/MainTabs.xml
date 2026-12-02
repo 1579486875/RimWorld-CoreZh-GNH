@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
-  <!-- Work tab -->
+  <!-- 工作页 -->
   <!-- EN: Manual priorities -->
   <ManualPriorities>自定义优先级</ManualPriorities>
   <!-- EN: higher priority -->
@@ -43,7 +43,7 @@
   <!-- EN: Disabled by quest '{0}' -->
   <WorkDisabledByQuest>因任务“{0}”被禁用</WorkDisabledByQuest>
   
-  <!-- Assign tab -->
+  <!-- 分配页 -->
   <!-- EN: Unchangeable -->
   <Unchangeable>不可变</Unchangeable>
   <!-- EN: Clr. forced -->
@@ -65,7 +65,7 @@
   <!-- EN: Manage reading policies -->
   <ManageReadingPolicies>管理阅读方案</ManageReadingPolicies>
   
-  <!-- Restrictions tab -->
+  <!-- 限制页 -->
   <!-- EN: Copy -->
   <Copy>复制</Copy>
   <!-- EN: Paste -->
@@ -73,7 +73,7 @@
   <!-- EN: Allowed area -->
   <AllowedArea>允许活动区域</AllowedArea>
   
-  <!-- Animals tab -->
+  <!-- 动物页 -->
   <!-- EN: Master -->
   <Master>主人</Master>
   <!-- EN: Pregnant ({0} / {1}) -->
@@ -85,13 +85,13 @@
   <!-- EN: Animal sterile. -->
   <AnimalAlreadySterile>动物已绝育。</AnimalAlreadySterile>
   
-  <!-- Wildlife tab -->
+  <!-- 野生动物页 -->
   <!-- EN: This creature is a predator. When hungry, it will hunt smaller creatures - possibly including people. -->
   <IsPredator>此生物是捕食者。当饥饿时，就会捕猎较小的生物——很可能包括人类。</IsPredator>
   <!-- EN: This creature is currently in mental state: {0} -->
   <IsInMentalState>当前生物所处的精神状态: {0}</IsInMentalState>
   
-  <!-- Factions tab -->
+  <!-- 派系页 -->
   <!-- EN: Hostile -->
   <Hostile>敌对</Hostile>
   <!-- EN: Ally -->
@@ -119,7 +119,7 @@
   <!-- EN: This faction is hostile. They will raid your settlements and caravans. If relations rise above {0}, they will become neutral. -->
   <CurrentGoodwillTip_Hostile>此派系为敌对。他们会袭击你的定居点和远行队。如果关系涨过{0}，他们会转为中立。</CurrentGoodwillTip_Hostile>
 
-  <!-- Social tab -->
+  <!-- 社交页 -->
   <!-- EN: Friend -->
   <Friend>朋友</Friend>
   <!-- EN: Rival -->
@@ -185,7 +185,7 @@
   <!-- EN: Colonists launched into space -->
   <ColonistsLaunched>进入太空的殖民者总数</ColonistsLaunched>
 
-  <!-- Research tab -->
+  <!-- 研究页 -->
   <!-- EN: Research -->
   <Research>研究</Research>
   <!-- EN: Study -->
@@ -235,13 +235,13 @@
   <!-- EN: unknown -->
   <UnknownResearch>未知</UnknownResearch>
 
-  <!-- Factions tab -->
+  <!-- 派系页 -->
   <!-- EN: Factions -->
   <FactionsTab>派系</FactionsTab>
   <!-- EN: No known factions -->
   <NoFactions>没有已知的派系</NoFactions>
 
-  <!-- Quests tab -->
+  <!-- 任务页 -->
   <!-- EN: Available -->
   <AvailableQuests>可接受</AvailableQuests>
   <!-- EN: Active -->
@@ -365,7 +365,7 @@
   <!-- EN: cannot accept in space -->
   <QuestNotSpace>不可在太空接受</QuestNotSpace>
 
-  <!-- Health tab -->
+  <!-- 健康页 -->
   <!-- EN: Creates need -->
   <CreatesNeed>创建需求</CreatesNeed>
   <!-- EN: Change defaults... -->

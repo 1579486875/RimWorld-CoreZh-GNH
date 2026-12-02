@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
-  <!-- Character tab -->
+  <!-- 角色页 -->
   <!-- EN: {PAWN_labelShort} currently has the title {TITLE}, awarded by {FACTION_name}. -->
   <RoyalTitleTooltipHasTitle>{PAWN_labelShort}当前具有头衔{TITLE}，由{FACTION_name}授予。</RoyalTitleTooltipHasTitle>
   <!-- EN: {PAWN_labelShort} will demand that this title's privileges be fully respected. -->
@@ -34,7 +34,7 @@
   <!-- EN: {0} title -->
   <RecruitmentResistanceRoyalTitleOffset>{0}头衔</RecruitmentResistanceRoyalTitleOffset>
   
-  <!-- Permits tab -->
+  <!-- 许可页 -->
   <!-- EN: Permits -->
   <TabPermits>许可</TabPermits>
   <!-- EN: Permits from {FACTION_name} -->
