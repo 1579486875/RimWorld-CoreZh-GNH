@@ -24,9 +24,7 @@
   <!-- EN: comfort -->
   <Comfort.label>舒适度</Comfort.label>
   <!-- EN: How comfortable an object is to sit or lay on.\n\nUsing comfortable objects fulfills a character's need for comfort. -->
-  <Comfort.description>一个物体在被坐上或躺下时给人的舒适程度。
-
-更舒适的家具有助于满足殖民者对舒适性的需求。</Comfort.description>
+  <Comfort.description>一个物体在被坐上或躺下时给人的舒适程度。\n\n更舒适的家具有助于满足殖民者对舒适性的需求。</Comfort.description>
   
   <!-- EN: deterioration rate -->
   <DeteriorationRate.label>老化速率</DeteriorationRate.label>

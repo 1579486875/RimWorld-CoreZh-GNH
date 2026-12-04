@@ -11,11 +11,7 @@
   <!-- EN: ghoul -->
   <Ghoul.label>食尸鬼</Ghoul.label>
   <!-- EN: This person has been implanted with an archotech shard, twisting them into a jittering murder machine. Its body is an amalgam of flesh and metal, while its mind cycles between half-conscious stupor and murderous intent.\n\nThey cannot work; they only fight. Ghouls must eat raw meat. If they go hungry, they can turn hostile.\n\nMany find ghouls' constant twitching to be disturbing, even when they aren't killing someone. -->
-  <Ghoul.description>此人体内植入了暗黑超凡碎片和活铁，被扭曲转化成了可怕的杀戮机器。它的躯体血肉与金属混杂，思绪也在半醒恍惚与杀戮冲动间跳转。
-
-食尸鬼不能从事任何类型的工作，只能战斗。它们还对生肉有着狂热的渴望和依赖。一旦它们感到饥饿，便会立刻充满敌意，甚至会反目攻击它们的制造者以满足自己的食欲。
-
-许多人都觉得食尸鬼不断抽搐的姿态十分惊悚，即便是在它们没杀人的时候。</Ghoul.description>
+  <Ghoul.description>此人体内植入了暗黑超凡碎片和活铁，被扭曲转化成了可怕的杀戮机器。它的躯体血肉与金属混杂，思绪也在半醒恍惚与杀戮冲动间跳转。\n\n食尸鬼不能从事任何类型的工作，只能战斗。它们还对生肉有着狂热的渴望和依赖。一旦它们感到饥饿，便会立刻充满敌意，甚至会反目攻击它们的制造者以满足自己的食欲。\n\n许多人都觉得食尸鬼不断抽搐的姿态十分惊悚，即便是在它们没杀人的时候。</Ghoul.description>
   
   <!-- EN: ghoul frenzy -->
   <GhoulFrenzy.label>食尸鬼狂热</GhoulFrenzy.label>

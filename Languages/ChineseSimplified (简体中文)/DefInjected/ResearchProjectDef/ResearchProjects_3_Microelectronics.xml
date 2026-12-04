@@ -52,9 +52,7 @@
   <!-- EN: ground-penetrating scanner -->
   <GroundPenetratingScanner.label>地质扫描仪</GroundPenetratingScanner.label>
   <!-- EN: Build ground-penetrating scanners that can detect drillable resources under the surface. Requires an advanced component to construct. -->
-  <GroundPenetratingScanner.description>解锁建造「地质扫描仪」，用于勘探需要深钻井开采的地下资源。
-
-注意：建造时需要高级零部件。</GroundPenetratingScanner.description>
+  <GroundPenetratingScanner.description>解锁建造「地质扫描仪」，用于勘探需要深钻井开采的地下资源。\n\n注意：建造时需要高级零部件。</GroundPenetratingScanner.description>
   <!-- EN:
     <li>subject->地球物理学</li>
     <li>subject->穿透式扫描仪</li>
