@@ -179,4 +179,17 @@
   <!-- EN: Menu background -->
   <SetBackgroundImage>主菜单背景</SetBackgroundImage>
 
+
+  <RespectSystemScaling>遵循系统显示缩放</RespectSystemScaling>
+  <RespectSystemScaling_Tooltip>启用时，界面缩放比例将乘以操作系统的显示缩放系数。禁用后则直接应用当前的界面缩放比例。</RespectSystemScaling_Tooltip>
+  <TextureCompressionAlwaysOn_Tooltip>Waylith引擎中的纹理压缩质量更高，且始终启用。</TextureCompressionAlwaysOn_Tooltip>
+  <DisplayMode>显示模式</DisplayMode>
+  <DisplayMode_Windowed>窗口显示</DisplayMode_Windowed>
+  <DisplayMode_ExclusiveFullscreen>独占式全屏</DisplayMode_ExclusiveFullscreen>
+  <Monitor>显示器</Monitor>
+  <Monitor_Automatic>自动选择</Monitor_Automatic>
+  <Gpu>显卡</Gpu>
+  <Gpu_Automatic>自动选择</Gpu_Automatic>
+  <Gpu_InUse>使用{0}中</Gpu_InUse>
+  <GpuChangedRestart>更改显卡将需要重启。未保存的内容会丢失。\n\n现在要重启吗？</GpuChangedRestart>
 </LanguageData>

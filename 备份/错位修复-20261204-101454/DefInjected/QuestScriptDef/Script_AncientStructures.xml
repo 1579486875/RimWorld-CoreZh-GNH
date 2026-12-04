@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription->[discoveryMethod][structureNameWithArticle]的位置。你可以搜刮这座建筑以获取贵重资源。\n\n请注意——远古建筑内可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处被虫群占据的聚落</li>
+  -->
+  <Opportunity_AncientInfestedSettlement.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod]了[structureNameWithArticle]的位置。你可以掠夺该建筑以获得宝贵资源。\n\n请注意，远古建筑中可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处被侵占的定居点</li>
+  </Opportunity_AncientInfestedSettlement.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]的发现</li>
+    <li>ancient(p=2)->远古</li>
+    <li>ancient->失落</li>
+    <li>structureName->被虫群占据的聚落</li>
+  -->
+  <Opportunity_AncientInfestedSettlement.questNameRules.rulesStrings>
+    <li>questName->这处[ancient][structureName]</li>
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]发现</li>
+    <li>ancient(p=2)->远古的</li>
+    <li>ancient->失落的</li>
+    <li>structureName->被侵占的定居点</li>
+  </Opportunity_AncientInfestedSettlement.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古建筑群</li>
+    <li>questMapFeature->一幅古老建筑的图画</li>
+    <li>questMapText->拾荒目标</li>
+    <li>questMapText->勘探地点</li>
+    <li>questMapText->危险的远古建筑</li>
+    <li>questMapText->当心陷阱</li>
+    <li>subject->虫巢</li>
+    <li>subject->虫害</li>
+    <li>questMapFeature->虫巢</li>
+    <li>questMapFeature->一幅巨蛛的解剖图</li>
+    <li>questMapText->到处都是虫</li>
+  -->
+  <Opportunity_AncientInfestedSettlement.questSubjectRules.rulesStrings>
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古遗迹</li>
+    <li>questMapFeature->一幢老旧建筑的素描</li>
+    <li>questMapText->搜刮目标</li>
+    <li>questMapText->探索地点</li>
+    <li>questMapText->危险的远古遗迹</li>
+    <li>questMapText->小心陷阱</li>
+    <li>subject->虫巢</li>
+    <li>subject->虫患区</li>
+    <li>questMapFeature->虫巢</li>
+    <li>questMapFeature->巨型蜘蛛的解剖画</li>
+    <li>questMapText->到处都是虫族</li>
+  </Opportunity_AncientInfestedSettlement.questSubjectRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->[discoveryMethod][structureNameWithArticle]的位置。你可以搜刮这座建筑以获取贵重资源。\n\n请注意——远古建筑内可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处远古化合燃料精炼厂</li>
+  -->
+  <Opportunity_AncientStructureChemfuelRefinery.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod]了[structureNameWithArticle]的位置。你可以掠夺该建筑以获得宝贵资源。\n\n请注意，远古建筑中可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处远古化合燃料精炼厂</li>
+  </Opportunity_AncientStructureChemfuelRefinery.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]的发现</li>
+    <li>ancient(p=2)->远古</li>
+    <li>ancient->失落</li>
+    <li>structureName->化合燃料精炼厂</li>
+  -->
+  <Opportunity_AncientStructureChemfuelRefinery.questNameRules.rulesStrings>
+    <li>questName->这处[ancient][structureName]</li>
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]发现</li>
+    <li>ancient(p=2)->远古的</li>
+    <li>ancient->失落的</li>
+    <li>structureName->化合燃料精炼厂</li>
+  </Opportunity_AncientStructureChemfuelRefinery.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古建筑群</li>
+    <li>questMapFeature->一幅古老建筑的图画</li>
+    <li>questMapText->拾荒目标</li>
+    <li>questMapText->勘探地点</li>
+    <li>questMapText->危险的远古建筑</li>
+    <li>questMapText->当心陷阱</li>
+    <li>subject->远古精炼厂</li>
+    <li>subject->化合燃料厂</li>
+    <li>questMapFeature->化合燃料精炼厂</li>
+    <li>questMapFeature->一幅化合燃料储罐的图画</li>
+    <li>questMapFeature->一幅精炼设备的素描</li>
+    <li>questMapText->化合燃料库</li>
+    <li>questMapText->此处有化合燃料</li>
+  -->
+  <Opportunity_AncientStructureChemfuelRefinery.questSubjectRules.rulesStrings>
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古遗迹</li>
+    <li>questMapFeature->一幢老旧建筑的素描</li>
+    <li>questMapText->搜刮目标</li>
+    <li>questMapText->探索地点</li>
+    <li>questMapText->危险的远古遗迹</li>
+    <li>questMapText->小心陷阱</li>
+    <li>subject->远古精炼厂</li>
+    <li>subject->化工厂</li>
+    <li>questMapFeature->化合燃料精炼厂</li>
+    <li>questMapFeature->化合燃料罐的图片</li>
+    <li>questMapFeature->精炼设备的素描</li>
+    <li>questMapText->化合燃料仓库</li>
+    <li>questMapText->这里有化合燃料</li>
+  </Opportunity_AncientStructureChemfuelRefinery.questSubjectRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->[discoveryMethod][structureNameWithArticle]的位置。你可以搜刮这座建筑以获取贵重资源。\n\n请注意——远古建筑内可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处远古驻防营地</li>
+  -->
+  <Opportunity_AncientStructureGarrison.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod]了[structureNameWithArticle]的位置。你可以掠夺该建筑以获得宝贵资源。\n\n请注意，远古建筑中可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处远古军营</li>
+  </Opportunity_AncientStructureGarrison.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]的发现</li>
+    <li>ancient(p=2)->远古</li>
+    <li>ancient->失落</li>
+    <li>structureName->驻防营地</li>
+  -->
+  <Opportunity_AncientStructureGarrison.questNameRules.rulesStrings>
+    <li>questName->这处[ancient][structureName]</li>
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]发现</li>
+    <li>ancient(p=2)->远古的</li>
+    <li>ancient->失落的</li>
+    <li>structureName->军营</li>
+  </Opportunity_AncientStructureGarrison.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古建筑群</li>
+    <li>questMapFeature->一幅古老建筑的图画</li>
+    <li>questMapText->拾荒目标</li>
+    <li>questMapText->勘探地点</li>
+    <li>questMapText->危险的远古建筑</li>
+    <li>questMapText->当心陷阱</li>
+    <li>subject->远古军事遗址</li>
+    <li>subject->远古驻防营地</li>
+    <li>questMapFeature->驻防营地</li>
+    <li>questMapFeature->一幅武器架的图画</li>
+    <li>questMapFeature->一幅突击步枪的炭笔素描</li>
+    <li>questMapText->武器设施</li>
+    <li>questMapText->远古军械库</li>
+    <li>questMapText->大量军用装备</li>
+  -->
+  <Opportunity_AncientStructureGarrison.questSubjectRules.rulesStrings>
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古遗迹</li>
+    <li>questMapFeature->一幢老旧建筑的素描</li>
+    <li>questMapText->搜刮目标</li>
+    <li>questMapText->探索地点</li>
+    <li>questMapText->危险的远古遗迹</li>
+    <li>questMapText->小心陷阱</li>
+    <li>subject->远古军事遗迹</li>
+    <li>subject->远古军营</li>
+    <li>questMapFeature->军营</li>
+    <li>questMapFeature->武器架的图片</li>
+    <li>questMapFeature->突击步枪的炭笔素描</li>
+    <li>questMapText->武器设施</li>
+    <li>questMapText->远古军械库</li>
+    <li>questMapText->大量军用装备</li>
+  </Opportunity_AncientStructureGarrison.questSubjectRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->[discoveryMethod][structureNameWithArticle]的位置。你可以搜刮这座建筑以获取贵重资源。\n\n请注意——远古建筑内可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处远古发射场</li>
+  -->
+  <Opportunity_AncientStructureLaunchSite.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod]了[structureNameWithArticle]的位置。你可以掠夺该建筑以获得宝贵资源。\n\n请注意，远古建筑中可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处远古发射场</li>
+  </Opportunity_AncientStructureLaunchSite.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]的发现</li>
+    <li>ancient(p=2)->远古</li>
+    <li>ancient->失落</li>
+    <li>structureName->发射场</li>
+  -->
+  <Opportunity_AncientStructureLaunchSite.questNameRules.rulesStrings>
+    <li>questName->这处[ancient][structureName]</li>
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]发现</li>
+    <li>ancient(p=2)->远古的</li>
+    <li>ancient->失落的</li>
+    <li>structureName->发射场</li>
+  </Opportunity_AncientStructureLaunchSite.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古建筑群</li>
+    <li>questMapFeature->一幅古老建筑的图画</li>
+    <li>questMapText->拾荒目标</li>
+    <li>questMapText->勘探地点</li>
+    <li>questMapText->危险的远古建筑</li>
+    <li>questMapText->当心陷阱</li>
+    <li>subject->远古发射场</li>
+    <li>subject->太空港</li>
+    <li>questMapFeature->发射场</li>
+    <li>questMapFeature->一幅穿梭机加注装置示意图</li>
+    <li>questMapFeature->一幅把财宝装进运输舱的素描</li>
+    <li>questMapText->他们有燃料</li>
+  -->
+  <Opportunity_AncientStructureLaunchSite.questSubjectRules.rulesStrings>
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古遗迹</li>
+    <li>questMapFeature->一幢老旧建筑的素描</li>
+    <li>questMapText->搜刮目标</li>
+    <li>questMapText->探索地点</li>
+    <li>questMapText->危险的远古遗迹</li>
+    <li>questMapText->小心陷阱</li>
+    <li>subject->远古发射场</li>
+    <li>subject->太空港</li>
+    <li>questMapFeature->发射场</li>
+    <li>questMapFeature->穿梭机加注装置的示意图</li>
+    <li>questMapFeature->将宝藏装载到运输舱的素描</li>
+    <li>questMapText->他们有燃料</li>
+  </Opportunity_AncientStructureLaunchSite.questSubjectRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->[discoveryMethod][structureNameWithArticle]的位置。你可以搜刮这座建筑以获取贵重资源。\n\n请注意——远古建筑内可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处远古仓库</li>
+  -->
+  <Opportunity_AncientStructureWarehouse.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod]了[structureNameWithArticle]的位置。你可以掠夺该建筑以获得宝贵资源。\n\n请注意，远古建筑中可能潜藏各种威胁。</li>
+    <li>structureNameWithArticle->一处远古仓库</li>
+  </Opportunity_AncientStructureWarehouse.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->[ancient] [structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]的发现</li>
+    <li>ancient(p=2)->远古</li>
+    <li>ancient->失落</li>
+    <li>structureName->仓库</li>
+  -->
+  <Opportunity_AncientStructureWarehouse.questNameRules.rulesStrings>
+    <li>questName->这处[ancient][structureName]</li>
+    <li>questName->[ancient][structureName]</li>
+    <li>questName->发现了[structureName]</li>
+    <li>questName->[structureName]发现</li>
+    <li>ancient(p=2)->远古的</li>
+    <li>ancient->失落的</li>
+    <li>structureName->仓库</li>
+  </Opportunity_AncientStructureWarehouse.questNameRules.rulesStrings>
+  <!-- EN:
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古建筑群</li>
+    <li>questMapFeature->一幅古老建筑的图画</li>
+    <li>questMapText->拾荒目标</li>
+    <li>questMapText->勘探地点</li>
+    <li>questMapText->危险的远古建筑</li>
+    <li>questMapText->当心陷阱</li>
+    <li>subject->远古库房</li>
+    <li>subject->仓库</li>
+    <li>questMapFeature->仓库</li>
+    <li>questMapFeature->一幅堆满箱子的货架示意图</li>
+    <li>questMapFeature->一幅叉车的素描</li>
+    <li>questMapText->巨型远古建筑</li>
+  -->
+  <Opportunity_AncientStructureWarehouse.questSubjectRules.rulesStrings>
+    <li>subject->远古建筑</li>
+    <li>subject->失落的地标</li>
+    <li>subject->远古遗迹</li>
+    <li>questMapFeature->一幢老旧建筑的素描</li>
+    <li>questMapText->搜刮目标</li>
+    <li>questMapText->探索地点</li>
+    <li>questMapText->危险的远古遗迹</li>
+    <li>questMapText->小心陷阱</li>
+    <li>subject->远古仓库</li>
+    <li>subject->仓库</li>
+    <li>questMapFeature->仓库</li>
+    <li>questMapFeature->堆满箱子的货架示意图</li>
+    <li>questMapFeature->叉车素描</li>
+    <li>questMapText->庞大的远古建筑</li>
+  </Opportunity_AncientStructureWarehouse.questSubjectRules.rulesStrings>
+  
+</LanguageData>
