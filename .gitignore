@@ -12,3 +12,13 @@ packing/*.zip
 _backup/
 _backup_*/
 _backup_before_*/
+
+# ⚠ 2026-12-04 补：中文的备份目录与 Python 缓存也必须忽略
+#   （原规则只写了英文的 _backup/，结果 34 个中文 备份/ 下的文件被跟踪了）
+备份/
+备份_*/
+备份_before_*/
+备份-*/
+__pycache__/
+*.pyc
+
