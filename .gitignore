@@ -21,4 +21,6 @@ _backup_before_*/
 备份-*/
 __pycache__/
 *.pyc
-
+# .NET 构建产物（2026-12-06 R133 补）
+obj/
+bin/
